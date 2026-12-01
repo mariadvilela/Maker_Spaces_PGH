@@ -195,3 +195,26 @@
         border-top: none;
     }
 }
+
+/* ---- Link to the full database (door puzzle) ---- */
+
+.db-link {
+    display: block;
+    min-height: 48px;
+    margin: 0.75rem 0 0;
+    padding: 0.7rem 1rem;
+    background: #8fe2ff;
+    color: #000;
+    font-size: 1.35rem;
+    letter-spacing: 0.05em;
+    line-height: 1.2;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: opacity 0.3s;
+}
+
+.db-link:hover,
+.db-link:focus-visible {
+    opacity: 0.8;
+}

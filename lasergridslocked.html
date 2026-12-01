@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S.P.I.E.S. Laser Grid</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styling.css">
+<link rel="stylesheet" href="css/blueprint.css">
+<link rel="stylesheet" href="css/vault.css">
+<link rel="stylesheet" href="css/security.css">
+</head>
+<body>
+    <div class="terminal">
+        <div class="scanlines"></div>
+        <main class="screen blueprint-screen" id="passcode-page" data-passcode="752" data-next="lasergridsunlocked.html">
+            <a class="back-link" href="security.html">&larr; Security</a>
+
+            <div class="content blueprint-content">
+                <h1 class="security-title">Laser grid</h1>
+                <p class="camera-status camera-status--on">Active</p>
+
+                <section id="gate">
+                    <div class="hint-box">
+                        <h2 class="hint-heading">Hint</h2>
+                        <p>Crack the three-digit code:</p>
+                        <ul class="guess-list">
+                            <li><span class="guess-code">012</span><span class="guess-clue">One number is correct and in the right position.</span></li>
+                            <li><span class="guess-code">035</span><span class="guess-clue">One number is correct but in the wrong position.</span></li>
+                            <li><span class="guess-code">270</span><span class="guess-clue">Two numbers are correct, but are in the wrong positions.</span></li>
+                        </ul>
+                    </div>
+
+                    <form id="gate-form" autocomplete="off">
+                        <label for="passcode" class="visually-hidden">Passcode</label>
+                        <input type="password" id="passcode" name="passcode" inputmode="numeric" maxlength="3" autocomplete="off" autocorrect="off" spellcheck="false" required>
+                        <p class="password-error" id="password-error" role="alert"></p>
+                        <button type="submit">Deactivate</button>
+                    </form>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="js/passcode.js"></script>
+    <script type="module" src="js/track.js"></script>
+</body>
+</html>

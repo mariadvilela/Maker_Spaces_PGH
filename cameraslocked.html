@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S.P.I.E.S. Security Camera</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styling.css">
+<link rel="stylesheet" href="css/blueprint.css">
+<link rel="stylesheet" href="css/vault.css">
+<link rel="stylesheet" href="css/security.css">
+</head>
+<body>
+    <div class="terminal">
+        <div class="scanlines"></div>
+        <main class="screen blueprint-screen" id="passcode-page" data-passcode="409" data-next="camerasunlocked.html">
+            <a class="back-link" href="security.html">&larr; Security</a>
+
+            <div class="content blueprint-content">
+                <h1 class="security-title">Security camera</h1>
+                <p class="camera-status camera-status--on">In operation</p>
+
+                <section id="gate">
+                    <div class="hint-box">
+                        <h2 class="hint-heading">Hint</h2>
+                        <p>Numbers are hidden around the website. Find all three:</p>
+                        <ol class="hint-list">
+                            <li>In the core of the cross</li>
+                            <li>Beneath the veil</li>
+                            <li>On the crown of the Savannah</li>
+                        </ol>
+                    </div>
+
+                    <form id="gate-form" autocomplete="off">
+                        <label for="passcode" class="visually-hidden">Passcode</label>
+                        <input type="password" id="passcode" name="passcode" inputmode="numeric" maxlength="3" autocomplete="off" autocorrect="off" spellcheck="false" required>
+                        <p class="password-error" id="password-error" role="alert"></p>
+                        <button type="submit">Shut off</button>
+                    </form>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="js/passcode.js"></script>
+    <script type="module" src="js/track.js"></script>
+</body>
+</html>

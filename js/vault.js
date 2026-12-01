@@ -2,10 +2,6 @@
 // Each page sets its own password(s) in the data-passwords attribute on
 // <main id="vault">, separated by commas. Capitalization and stray spaces
 // are ignored.
-//
-// NOTE: this runs in the browser, so the password and the image address are
-// visible to anyone who views the page source. That's fine for a game gate,
-// not for real secrets.
 const vault = document.getElementById("vault");
 const PASSWORDS = vault.dataset.passwords
   .split(",")

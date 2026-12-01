@@ -2,8 +2,33 @@
    Shared terminal look comes from styling.css; the message boxes reuse its
    .journal-entry / .entry-title / .entry-body styles. */
 
+/* The screen is a column so the Return link sits at the screen's top-left,
+   exactly like the Home link on the other pages. */
+.screen.home-screen {
+    display: flex;
+    flex-direction: column;
+}
+
+.back-link {
+    align-self: flex-start;
+    display: inline-block;
+    min-height: 44px;
+    line-height: 44px;
+    font-size: 1.5rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #8fe2ff;
+    text-decoration: none;
+}
+
+.back-link:hover,
+.back-link:focus-visible {
+    text-decoration: underline;
+}
+
 .home-content {
-    min-height: 100%;
+    width: 100%;
+    flex: 1 0 auto;
     display: flex;
     flex-direction: column;
     max-width: 800px;
@@ -73,4 +98,30 @@
 .radio-link:hover,
 .radio-link:focus-visible {
     opacity: 0.8;
+}
+/* ---- "New file located" notice above the message ---- */
+
+.new-file {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.new-file-text {
+    margin-bottom: 0.75rem;
+    font-size: clamp(1.5rem, 6vw, 2rem);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    animation: new-file-blink 1.6s ease-in-out infinite;
+}
+
+@keyframes new-file-blink {
+    50% {
+        opacity: 0.45;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .new-file-text {
+        animation: none;
+    }
 }
